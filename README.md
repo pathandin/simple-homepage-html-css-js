@@ -1,4 +1,4 @@
-# BrightSpace -- Responsive Homepage
+# BrightSpace - Responsive Homepage
 
 A simple, modern, and responsive homepage built using **HTML5, CSS3, and
 JavaScript**. This beginner-friendly project demonstrates how the three
