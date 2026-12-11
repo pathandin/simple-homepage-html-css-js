@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple responsive homepage built with HTML5, CSS3 and JavaScript.">
+  <title>BrightSpace | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">Bright<span>Space</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <p class="eyebrow">WELCOME TO BRIGHTSPACE</p>
+        <h1>Ideas become <span>great things.</span></h1>
+        <p class="intro">A clean, simple starting point for your next big idea. Explore what we do and let's build something meaningful together.</p>
+        <a class="button primary" href="#services">Explore services</a>
+        <a class="button secondary" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>Simple thinking. <span>Smart solutions.</span></h2>
+        <p>We turn ambitious ideas into useful experiences through thoughtful planning, creative design and reliable execution.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT WE DO</p><h2>Our services</h2>
+          <p>Everything you need to take your next step with confidence.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">✦</div><h3>Creative Design</h3><p>Engaging visuals and experiences that make your brand stand out.</p></article>
+          <article class="card"><div class="icon">⌘</div><h3>Web Development</h3><p>Responsive, accessible websites built with modern web technologies.</p></article>
+          <article class="card"><div class="icon">↗</div><h3>Digital Growth</h3><p>Practical digital strategies that help you reach the right audience.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a project in mind?</h2><p>Tell us a little about it. We'd love to hear from you.</p></div>
+        <a class="button light" href="mailto:hello@example.com">Get in touch</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner">
+    <a class="logo" href="#home">Bright<span>Space</span></a>
+    <p>© <span id="year"></span> BrightSpace. All rights reserved.</p>
+  </div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
